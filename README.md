@@ -96,6 +96,7 @@ This is my new repository for daily leetcode problemsolving
 | [0015-3sum](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0680-valid-palindrome-ii) |
@@ -150,6 +151,7 @@ This is my new repository for daily leetcode problemsolving
 | [0198-house-robber](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0215-kth-largest-element-in-an-array) |
+| [0283-move-zeroes](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0300-longest-increasing-subsequence) |
 | [0496-next-greater-element-i](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0503-next-greater-element-ii) |
