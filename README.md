@@ -93,6 +93,7 @@ This is my new repository for daily leetcode problemsolving
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -104,6 +105,7 @@ This is my new repository for daily leetcode problemsolving
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0011-container-with-most-water) |
 | [0316-remove-duplicate-letters](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0680-valid-palindrome-ii) |
@@ -134,6 +136,7 @@ This is my new repository for daily leetcode problemsolving
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
