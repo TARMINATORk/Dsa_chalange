@@ -70,6 +70,7 @@ This is my new repository for daily leetcode problemsolving
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -95,6 +96,7 @@ This is my new repository for daily leetcode problemsolving
 | [0005-longest-palindromic-substring](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0283-move-zeroes) |
@@ -115,6 +117,7 @@ This is my new repository for daily leetcode problemsolving
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0085-maximal-rectangle) |
@@ -141,6 +144,7 @@ This is my new repository for daily leetcode problemsolving
 | [0033-search-in-rotated-sorted-array](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0084-largest-rectangle-in-histogram) |
@@ -170,6 +174,7 @@ This is my new repository for daily leetcode problemsolving
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0316-remove-duplicate-letters) |
