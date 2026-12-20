@@ -12,6 +12,7 @@ This is my new repository for daily leetcode problemsolving
 | [0030-substring-with-concatenation-of-all-words](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0076-minimum-window-substring) |
+| [0125-valid-palindrome](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0227-basic-calculator-ii) |
 | [0316-remove-duplicate-letters](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0316-remove-duplicate-letters) |
@@ -99,6 +100,7 @@ This is my new repository for daily leetcode problemsolving
 | [0015-3sum](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0344-reverse-string) |
