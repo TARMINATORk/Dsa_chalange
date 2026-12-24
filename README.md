@@ -279,4 +279,8 @@ This is my new repository for daily leetcode problemsolving
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0070-climbing-stairs) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
