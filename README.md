@@ -215,6 +215,7 @@ This is my new repository for daily leetcode problemsolving
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0150-evaluate-reverse-polish-notation) |
