@@ -17,6 +17,7 @@ This is my new repository for daily leetcode problemsolving
 | [0227-basic-calculator-ii](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0227-basic-calculator-ii) |
 | [0316-remove-duplicate-letters](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0402-remove-k-digits) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -39,6 +40,7 @@ This is my new repository for daily leetcode problemsolving
 | [0076-minimum-window-substring](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0496-next-greater-element-i) |
@@ -67,6 +69,7 @@ This is my new repository for daily leetcode problemsolving
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0451-sort-characters-by-frequency) |
 ## Stack
 |  |
@@ -284,4 +287,8 @@ This is my new repository for daily leetcode problemsolving
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0005-longest-palindromic-substring) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/TARMINATORk/Dsa_chalange/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
